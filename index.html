@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyber Security Awareness Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">🛡️ CyberSafe</div>
+    <nav aria-label="Primary navigation">
+      <a href="#learn">Learn</a>
+      <a href="#scams">Common Scams</a>
+      <a href="#dashboard">Progress</a>
+      <a href="#quiz">Take Quiz</a>
+      <a href="#news">Safety News</a>
+      <a href="#report">Get Help</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark theme">🌙</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">STAY ALERT • STAY PROTECTED</p>
+        <h1>Cyber Security Awareness Platform</h1>
+        <p class="hero-subtitle">Learn how to identify phishing, digital arrest scams, and malicious applications before they put your data or money at risk.</p>
+        <a class="button" href="#scams">Explore Safety Tips</a>
+      </div>
+      <div class="shield-art" aria-hidden="true">🛡️</div>
+    </section>
+
+    <section id="learn" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">BASIC KNOWLEDGE</p>
+        <h2>What is cyber security?</h2>
+      </div>
+      <p class="intro">Cyber security means protecting computers, mobile phones, networks, and personal information from online attacks, misuse, and unauthorized access.</p>
+      <div class="feature-grid">
+        <article class="feature-card"><span>🔐</span><h3>Protect your data</h3><p>Use strong, unique passwords and never share OTPs, PINs, or passwords.</p></article>
+        <article class="feature-card"><span>🔎</span><h3>Check before clicking</h3><p>Verify links, sender addresses, app publishers, and website names.</p></article>
+        <article class="feature-card"><span>📱</span><h3>Keep devices safe</h3><p>Update your phone and install apps only from trusted app stores.</p></article>
+      </div>
+    </section>
+
+    <section id="scams" class="section tinted">
+      <div class="section-heading">
+        <p class="eyebrow">KNOW THE WARNING SIGNS</p>
+        <h2>Common online threats</h2>
+      </div>
+      <div class="scam-grid">
+        <article class="scam-card">
+          <div class="card-icon">✉️</div>
+          <h3>Phishing scams</h3>
+          <p>Fraudulent emails, SMS messages, or websites try to trick you into revealing passwords, bank details, or OTPs.</p>
+          <h4>Warning signs</h4>
+          <ul><li>Urgent messages asking you to act immediately.</li><li>Unknown links or unexpected attachments.</li><li>Requests for passwords, OTPs, or bank details.</li></ul>
+          <p class="safe-tip"><strong>Stay safe:</strong> Do not click suspicious links. Contact the organization through its official app or website.</p>
+        </article>
+        <article class="scam-card">
+          <div class="card-icon">📞</div>
+          <h3>Digital arrest scams</h3>
+          <p>Scammers pretend to be police or government officials, often using video calls and threats of arrest to frighten people into paying money.</p>
+          <h4>Warning signs</h4>
+          <ul><li>Threats of immediate arrest or legal action.</li><li>Demand for money to “settle” a case.</li><li>Instructions to stay on a video call or keep the matter secret.</li></ul>
+          <p class="safe-tip"><strong>Stay safe:</strong> Do not transfer money. End the call and independently verify through official channels.</p>
+        </article>
+        <article class="scam-card">
+          <div class="card-icon">📲</div>
+          <h3>Malicious applications</h3>
+          <p>Some apps may contain harmful software that steals information, spies on activity, or takes control of parts of your device.</p>
+          <h4>Warning signs</h4>
+          <ul><li>Apps from unknown websites or links.</li><li>Unnecessary permissions, such as access to SMS or contacts.</li><li>Unexpected pop-ups, battery drain, or unusual activity.</li></ul>
+          <p class="safe-tip"><strong>Stay safe:</strong> Install apps from trusted stores, review permissions, and remove apps you do not trust.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">EVERYDAY PROTECTION</p>
+        <h2>Five habits for safer internet use</h2>
+      </div>
+      <ol class="safety-list">
+        <li><span>01</span> Create strong passwords and enable two-factor authentication.</li>
+        <li><span>02</span> Never share OTPs, UPI PINs, passwords, or remote-access codes.</li>
+        <li><span>03</span> Verify unexpected calls, messages, payment requests, and links.</li>
+        <li><span>04</span> Keep your operating system and applications updated.</li>
+        <li><span>05</span> Back up important files and use a screen lock on your devices.</li>
+      </ol>
+    </section>
+
+    <section id="quiz" class="section tinted">
+      <div class="section-heading">
+        <p class="eyebrow">TEST YOUR KNOWLEDGE</p>
+        <h2>Cyber safety quiz</h2>
+        <p>Choose the safest answer for each question.</p>
+      </div>
+      <div class="quiz-box">
+        <div id="quiz-question" class="quiz-question">Loading question...</div>
+        <div id="quiz-options" class="quiz-options"></div>
+        <p id="quiz-feedback" class="quiz-feedback" aria-live="polite"></p>
+        <div class="quiz-bottom">
+          <span id="quiz-progress">Question 1 of 5</span>
+          <button id="next-button" class="button" disabled>Next question</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="dashboard" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">YOUR LEARNING JOURNEY</p>
+        <h2>Awareness progress</h2>
+        <p>Progress is saved automatically on this device.</p>
+      </div>
+      <div class="dashboard-grid">
+        <article class="dashboard-card">
+          <span class="dashboard-icon">🎯</span>
+          <div>
+            <p>Quiz completion</p>
+            <strong id="quiz-status">Not completed</strong>
+          </div>
+          <div class="progress-track"><span id="quiz-progress-bar"></span></div>
+        </article>
+        <article class="dashboard-card">
+          <span class="dashboard-icon">🏆</span>
+          <div>
+            <p>Best quiz score</p>
+            <strong id="best-score">0 / 5</strong>
+          </div>
+          <div class="progress-track"><span id="score-progress-bar"></span></div>
+        </article>
+        <article class="dashboard-card">
+          <span class="dashboard-icon">✅</span>
+          <div>
+            <p>Response checklist</p>
+            <strong id="checklist-status">0 / 4 complete</strong>
+          </div>
+          <div class="progress-track"><span id="checklist-progress-bar"></span></div>
+        </article>
+      </div>
+      <button id="reset-progress" class="button secondary-button" type="button">Reset progress</button>
+    </section>
+
+    <section id="news" class="section tinted">
+      <div class="section-heading">
+        <p class="eyebrow">STAY INFORMED</p>
+        <h2>Cyber safety awareness</h2>
+        <p>Check these official sources regularly for current alerts and guidance.</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <span class="news-tag">Financial fraud</span>
+          <h3>Report fraud quickly</h3>
+          <p>India's 1930 helpline and cybercrime portal provide routes to report financial cyber fraud.</p>
+          <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">Open official portal →</a>
+        </article>
+        <article class="news-card">
+          <span class="news-tag">Digital safety</span>
+          <h3>App and device security</h3>
+          <p>Review app permissions, keep devices updated, and only install software from trusted sources.</p>
+          <a href="https://www.cert-in.org.in/" target="_blank" rel="noopener noreferrer">Visit CERT-In →</a>
+        </article>
+        <article class="news-card">
+          <span class="news-tag">Emergency help</span>
+          <h3>Act before more damage occurs</h3>
+          <p>Contact your bank, change affected passwords, preserve evidence, and report the incident promptly.</p>
+          <a href="https://cybercrime.gov.in/Webform/Crime_Auth.aspx" target="_blank" rel="noopener noreferrer">Start a report →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="report" class="section help-section">
+      <div>
+        <p class="eyebrow">IF SOMETHING GOES WRONG</p>
+        <h2>Act quickly. Do not panic.</h2>
+        <p>If you suspect an online scam, stop communicating with the suspected scammer. Do not send more money or share additional information. Save messages, phone numbers, transaction IDs, and screenshots as evidence.</p>
+        <a class="button" href="https://www.cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">Visit India's Cyber Crime Portal</a>
+        <p class="small-note">In India, you can call the cyber fraud helpline 1930 as soon as possible to report financial cyber fraud.</p>
+      </div>
+      <div class="help-checklist">
+        <h3>Quick response checklist</h3>
+        <label><input class="checklist-item" type="checkbox"> Stop replying to suspicious messages or calls.</label>
+        <label><input class="checklist-item" type="checkbox"> Contact your bank immediately if money is involved.</label>
+        <label><input class="checklist-item" type="checkbox"> Change passwords if an account may be compromised.</label>
+        <label><input class="checklist-item" type="checkbox"> Save evidence and report the incident.</label>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="section-heading">
+        <p class="eyebrow">CONTACT & FEEDBACK</p>
+        <h2>Share a cyber safety question</h2>
+        <p>This form creates a local summary and does not send data to a server.</p>
+      </div>
+      <form id="feedback-form" class="feedback-form">
+        <label for="feedback-name">Name</label>
+        <input id="feedback-name" name="name" type="text" maxlength="80" required>
+        <label for="feedback-email">Email</label>
+        <input id="feedback-email" name="email" type="email" maxlength="120" required>
+        <label for="feedback-message">Question or feedback</label>
+        <textarea id="feedback-message" name="message" rows="5" maxlength="1000" required></textarea>
+        <button class="button" type="submit">Create local summary</button>
+        <p id="feedback-status" class="feedback-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 CyberSafe Awareness Project | Learn • Verify • Protect</p>
+    <p class="footer-note">Educational information only. Always verify urgent requests through official channels.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
